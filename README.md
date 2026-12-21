@@ -13,17 +13,20 @@
 | [01 电子云与相位](01-wave.md) | 一个电子为什么能画成一片云？ | probability density, relative phase |
 | [02 成键与反键](02-bond.md) | 用两个孤立轨道，怎么同时考虑两个核？ | LCAO, bonding, antibonding |
 | [03 平均动能](03-energy.md) | 节面上密度为零，动能为什么仍可能更高？ | expectation value, kinetic energy |
-| [04 局域化](04-localization.md) | 电子集中在一个位置，势能一定更低吗？ | localization, polaron |
+| [04 局域化](04-localization.md) | 电子云有多宽？为什么改变宽度会移动吸收峰？ | localization, FWHM, polaron |
 | [05 跳跃导电](05-hopping.md) | 可以用薛定谔方程算激活能吗？ | hopping, activation barrier |
 | [06 论文读图](06-bkbo.md) | 氧原子移动了，能否断定电子局域化？ | diffuse scattering, structural correlations |
 
-**只想复习最后一个问题？** 直接读 [第 05 节](05-hopping.md)。**准备英语研讨会？** 先读 [第 06 节](06-bkbo.md)，每节末尾还有一句可用于口头解释的英文。
+**复习入口：** [第一课口试：10 题与折叠答案](review.md) · [特征宽度怎么量](04-localization.md#特征宽度-l-怎么量) · [宽度和实际物性](04-localization.md#宽度和实际物性)
+
+**想了解激活能？** 直接读 [第 05 节](05-hopping.md)。**准备英语研讨会？** 先读 [第 06 节](06-bkbo.md)，每节末尾还有一句可用于口头解释的英文。
 
 ## 一分钟复习
 
 | 你看到的量 | 它能回答什么 | 容易误读成什么 |
 |:---|:---|:---|
 | 电子云的浓淡 | 在哪一小块空间更容易测到电子 | 电子按怎样的轨迹运动 |
+| 概率密度的半高全宽 | 在峰高一半处，分布横跨多远 | 电子无法越过的边界 |
 | 波函数的相对正负号 | 两部分在哪里增强或抵消 | 电子带正电还是负电 |
 | 两种稳定状态的能量差 | 哪种状态在能量上更有利 | 从一种状态过渡到另一种有多快 |
 | 路径上的能垒 | 在选定模型下，跳跃需要跨过多高的能量差 | 电子能带的带隙 |

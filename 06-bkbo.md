@@ -18,6 +18,20 @@
 
 注意：这个一维练习只教判断对称性。真实结构中的位移也可以垂直于键轴，不能把它当作论文中的三维位移模型。这里翻转的是**原子坐标**，不是给波函数换一个整体正负号。
 
+<details>
+<summary>换一个问题：如果中间是 O，两边是 Bi 呢？</summary>
+
+这次固定两个 Bi，只让桥接的氧沿直线向左移动。注意和上面固定中心 Bi 的 O–Bi–O 练习不同。
+
+    Bi ---- 2.10 Å ---- O ---- 2.10 Å ---- Bi
+    Bi --- 2.00 Å --- O ----- 2.20 Å ----- Bi
+
+从上到下，左键缩短了 0.10 Å，右键伸长了 0.10 Å。假设轨道形状和方向近似不变，考虑 Bi 6s 与指向键轴的 O 2p 轨道，通常预期左侧重叠和电子耦合的**绝对值**变大，右侧变小。比较大小是因为 p 轨道两侧的波瓣符号相反。不能把[两个氢 1s 的公式](02-bond.md#重叠积分-s)直接用于 Bi–O。
+
+两边不再等价，电子能量和空间分布可能改变。仅凭这两个距离，不能算出转移了多少电荷、断定载流子局域，更不能证明超导由这种位移引起。下面 Fig. 2 的作者解释重点是氧的**横向**位移，和本题沿键轴的假设不同。
+
+</details>
+
 ## 2023 年：先读图，再读解释
 
 主文：[Griffitt 等，Nature Communications 14, 845 (2023)](https://www.nature.com/articles/s41467-023-36348-9) · [补充材料 S1、S2](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-36348-9/MediaObjects/41467_2023_36348_MOESM1_ESM.pdf)
@@ -77,4 +91,4 @@ $`r`$ 是原子对间距， $`A(r)`$ 是随距离衰减的信号包络， $`A_0`
 
 > Diffuse scattering tells us how atomic displacements are correlated. In BKBO, we need to distinguish two questions: are there different local Bi–O environments, and how are these environments arranged? Neither observation alone tells us how fast a charge carrier can hop.
 
-[回到学习吧](README.md) · [复习如何计算跳跃能垒](05-hopping.md)
+[第一课自测与答案](review.md) · [回到学习吧](README.md) · [复习如何计算跳跃能垒](05-hopping.md)
