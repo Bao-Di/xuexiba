@@ -24,10 +24,7 @@ $$
 
 对于孤立氢原子基态：
 
-```math
-\phi_{1s}(r)=\frac{e^{-r/a_0}}{\sqrt{\pi a_0^3}},\qquad
-dP=4\pi r^2|\phi_{1s}(r)|^2\,dr.
-```
+$`\displaystyle \phi_{1s}(r)=\frac{e^{-r/a_0}}{\sqrt{\pi a_0^3}},\qquad dP=4\pi r^2|\phi_{1s}(r)|^2\,dr.`$
 
 $`r`$ 是距核的距离， $`a_0`$ 是玻尔半径，约 0.529 Å； $`e`$ 在指数里是自然常数。 $`\phi_{1s}`$ 是基态轨道。 $`4\pi r^2dr`$ 是厚度为 $`dr`$ 的薄球壳体积， $`dP`$ 是电子落在这层球壳内的概率。
 
@@ -66,9 +63,7 @@ $`r`$ 是距核的距离， $`a_0`$ 是玻尔半径，约 0.529 Å； $`e`$ 在�
 
 若翻转后仍是同一个物理态，波函数可以相差一个整体相位。沿核间轴，以中点为原点：
 
-```math
-\psi(-x)=C\psi(x),\qquad \psi(x)=C^2\psi(x)\quad\Rightarrow\quad C=\pm1.
-```
+$`\displaystyle \psi(-x)=C\psi(x),\qquad \psi(x)=C^2\psi(x)\quad\Rightarrow\quad C=\pm1.`$
 
 $`x`$ 是沿轴的坐标， $`C`$ 是每次翻转得到的同一个常数。翻两次必须恢复原函数，所以 $`C^2=1`$ 。反对称时，令 $`x=0`$ ，得到 $`\psi(0)=-\psi(0)`$ ，只能为零。
 

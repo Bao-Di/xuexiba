@@ -28,21 +28,13 @@ $$
 
 选两个不同动能的本征态，即动能测量结果确定的状态。它们构成这个例子的正交归一基：
 
-```math
-\psi=c_1\phi_1+c_2\phi_2,\qquad
-\hat T\phi_i=T_i\phi_i,\qquad
-\int\phi_i^*\phi_j\,dx=\delta_{ij}.
-```
+$`\displaystyle \psi=c_1\phi_1+c_2\phi_2,\qquad \hat T\phi_i=T_i\phi_i,\qquad \int\phi_i^*\phi_j\,dx=\delta_{ij}.`$
 
 $`\phi_i`$ 是第 $`i`$ 个态， $`T_i`$ 是它的动能。 $`\delta_{ij}`$ 在两下标相同时为 1，不同时为 0。按玻恩规则，测到 $`T_i`$ 的概率是对应振幅 $`c_i`$ 的模平方。
 
 把左右两边的波函数分别展开，得到四项。两项交叉积分为零，另外两项各留下一个振幅乘它的复共轭：
 
-```math
-\int\psi^*\hat T\psi\,dx
-=\sum_{i,j=1}^2 c_i^*c_j T_j\delta_{ij}
-=|c_1|^2T_1+|c_2|^2T_2=3.2\,\mathrm{eV}.
-```
+$`\displaystyle \int\psi^*\hat T\psi\,dx =\sum_{i,j=1}^2 c_i^*c_j T_j\delta_{ij} =|c_1|^2T_1+|c_2|^2T_2=3.2\,\mathrm{eV}.`$
 
 求和遍历两种状态， $`i`$ 标记左边， $`j`$ 标记右边。左边的复共轭使保留下来的权重为 $`c_i^*c_i=|c_i|^2`$ ，也就是 0.8 和 0.2。这里用到了量子测量规则；只靠经典动能公式推不出概率规则。
 
@@ -57,19 +49,13 @@ $`\phi_i`$ 是第 $`i`$ 个态， $`T_i`$ 是它的动能。 $`\delta_{ij}`$ 在
 <details>
 <summary>推导第一步：从德布罗意关系到动能算符</summary>
 
-```math
-\psi_k(x)=Ae^{ikx},\quad p=\hbar k,\quad
--i\hbar\frac{d\psi_k}{dx}=\hbar k\psi_k.
-```
+$`\displaystyle \psi_k(x)=Ae^{ikx},\quad p=\hbar k,\quad -i\hbar\frac{d\psi_k}{dx}=\hbar k\psi_k.`$
 
 $`A`$ 为常数， $`i^2=-1`$ ， $`k`$ 是带方向符号的波数， $`|k|=2\pi/\lambda`$ ， $`\lambda`$ 是波长。 $`\hbar=h/(2\pi)`$ ， $`h`$ 是普朗克常数， $`p`$ 是动量。最后一步用到指数函数求导。平面波用于识别动量的作用方式，本身不在无限直线上归一化。
 
 一般波包能分解为不同波数的平面波。于是位置表象中的动量和动能算符是：
 
-```math
-\hat p=-i\hbar\frac{d}{dx},\qquad
-\hat T=\frac{\hat p^2}{2m}=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.
-```
+$`\displaystyle \hat p=-i\hbar\frac{d}{dx},\qquad \hat T=\frac{\hat p^2}{2m}=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.`$
 
 $`m`$ 是电子质量。把 $`\hat p`$ 连续作用两次，带来两次求导；负号来自 $`(-i)^2=-1`$ 。
 
@@ -80,11 +66,7 @@ $`m`$ 是电子质量。把 $`\hat p`$ 连续作用两次，带来两次求导�
 
 对光滑、在远处充分衰减的束缚态，分部积分一次：
 
-```math
-\int_{-\infty}^{+\infty}\psi^*\psi''\,dx
-=[\psi^*\psi']_{-\infty}^{+\infty}
--\int_{-\infty}^{+\infty}(\psi')^*\psi'\,dx.
-```
+$`\displaystyle \int_{-\infty}^{+\infty}\psi^*\psi''\,dx =[\psi^*\psi']_{-\infty}^{+\infty} -\int_{-\infty}^{+\infty}(\psi')^*\psi'\,dx.`$
 
 一撇是对位置的一阶导数，两撇是二阶导数。方括号表示两端取值之差，在这里为零。最后一项的乘积是斜率的模平方。积分前面的负号与动能算符中的负号相消。
 
