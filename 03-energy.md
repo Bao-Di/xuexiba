@@ -81,6 +81,8 @@ $$
 
 $`d\psi/dx`$ 描述波函数随位置的变化。积分要考虑**整个空间**；三维时还要把另外两个方向的导数模平方加进来，并对体积积分。不能把节面上的一点解释成“电子在那里跑得特别快”。
 
+**这个积分里没有 L，宽度怎么会影响动能？** 宽度藏在波函数的形状里。可以先看[怎样量出 6 Å](04-localization.md#特征宽度-l-怎么量)，再跟着 [04A 的五步推导](04a-width-energy.md)算一遍：压到 3 Å 后，斜率模平方变为 8 倍，为什么动能只变为 4 倍？
+
 **试着讲一句：** A node is a place where the wave function vanishes. Its slope there can still be large.
 
 [UC Davis §7.3，动量算符](https://phys.libretexts.org/Courses/University_of_California_Davis/UCD%3A_Physics_9D__Modern_Physics/7%3A_Matter_Waves/7.3%3A_Operators_and_Observables) · [Atkins 等 §1.11，测量与期望值](https://web.stanford.edu/~oas/SI/QM/atkins_mqm_ch01.pdf#page=13) · [Tamvakis，习题 1.2(c)，分部积分](https://faculty.washington.edu/seattle/physics441/problems/Tamvakis.pdf#page=13)
