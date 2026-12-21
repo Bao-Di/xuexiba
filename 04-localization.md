@@ -46,17 +46,17 @@ $$
 <details>
 <summary>展开两行推导：为什么是四倍，不是两倍？</summary>
 
-$$
+```math
 \psi_b(x)=\sqrt{b}\,\psi(bx),\qquad
 \psi_b'(x)=b^{3/2}\psi'(bx).
-$$
+```
 
 $`b>1`$ 是无量纲压缩倍数。前面的平方根保证归一化；求导又带来一个 $`b`$ 。撇号是对函数自变量求导。
 
-$$
+```math
 \langle T\rangle_b=\frac{\hbar^2}{2m}\int b^3|\psi'(bx)|^2dx
 =b^2\langle T\rangle.
-$$
+```
 
 换元 $`u=bx`$ 后， $`dx=du/b`$ ，因此三次方变成二次方。 $`m`$ 是电子质量， $`\hbar`$ 是约化普朗克常数。取 $`b=2`$ 就得到四倍。这是连续空间中对固定形状波包的缩放，不是所有晶体局域态都服从的材料定律。
 

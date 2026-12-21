@@ -64,16 +64,16 @@ $`U_A,U_B,U_C`$ 是三种构型的总能量。 $`\Delta U_{AB}`$ 比两个终点
 <details>
 <summary>展开：具体向薛定谔方程输入了什么？</summary>
 
-$$
+```math
 \mathbf R_i(s)=(1-s)\mathbf R_i^A+s\mathbf R_i^B,\qquad 0\leq s\leq1 .
-$$
+```
 
 $`\mathbf R_i^A,\mathbf R_i^B`$ 是同一个原子核在两端的位置，单位 Å； $`s`$ 是无量纲进度。这是直线插值的初始猜测。真实路径的最高点未必在一半。
 
-$$
+```math
 \hat H_e(\mathbf R)\Psi_{\mathbf R}=E_e(\mathbf R)\Psi_{\mathbf R},
 \qquad U(\mathbf R)=E_e(\mathbf R)+V_{nn}(\mathbf R).
-$$
+```
 
 $`\mathbf R`$ 代表全部核坐标。 $`\hat H_e`$ 包含电子动能、电子与核的相互作用和电子之间的相互作用。 $`\Psi_{\mathbf R}`$ 是该构型下的电子态， $`E_e`$ 是电子能量， $`V_{nn}`$ 是核间排斥能， $`U`$ 是固定核构型的总能量。
 
@@ -100,9 +100,9 @@ $`\Gamma`$ 是跳跃速率， $`\Gamma_0`$ 是频率前因子，单位均为每�
 
 实验常测电导率而不是单次跳跃速率。一种绝热小极化子模型在适用温区给出：
 
-$$
+```math
 \sigma(T)=\frac{\sigma_0}{T}\exp\left(-\frac{E_a}{k_BT}\right).
-$$
+```
 
 $`\sigma`$ 是电导率（S/m）， $`\sigma_0`$ 为近似常数（S·K/m）。若此模型成立，用固定单位作 $`\ln(\sigma T)`$ 对 $`1/T`$ 的图，直线斜率是 $`-E_a/k_B`$ 。严格说，对数中应除以一个同单位的固定参考量，不影响斜率。若测得的是电阻率，应先用电阻率的倒数得到电导率。
 
