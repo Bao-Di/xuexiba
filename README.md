@@ -24,12 +24,16 @@
 
 ### 第二章：从跳跃积分到能带
 
+**从最近的讨论继续：** [矩阵从哪来？为什么换基底？](chapter-02/01b-basis.md) 前三节只用两行方程和一个测量例子。已经看懂换基，可以直接读[从波函数算对应能量](chapter-02/01b-basis.md#五对应的能量究竟是怎么算出来的)。
+
 [先看同一个耦合下的两种初态](chapter-02/README.md)。想知道 t 为什么既能给出能量差，又能决定时间尺度，可以先读 2.2 和 2.4。
 
 | 节 | 带着这个问题读 | 读完能解释的英文术语 |
 |:---|:---|:---|
 | [2.1 轨道与投影](chapter-02/01-projection.md) | 重叠积分为零，跳跃积分为什么可以不为零？ | orthogonalization, hopping integral |
 | [2.1A 选读：计算 t](chapter-02/01a-hydrogen.md) | 从两个氢 1s 轨道出发，能算回第一章的能级分裂吗？ | two-center integrals |
+| [2.1B 对话复习：矩阵与换基](chapter-02/01b-basis.md) | 怎样从两个积分方程读出耦合，再算到 B 的占据概率？ | basis, matrix, occupation |
+| [2.1C 选读：平均动能](chapter-02/01c-kinetic.md) | 为什么只看中点斜率不够？动能差等于两倍的 t 吗？ | kinetic energy, gradient |
 | [2.2 两个位置](chapter-02/02-pair.md) | 为什么两个位置各占一半，能量却不一样？ | eigenstate, level splitting |
 | [2.3 三个位置](chapter-02/03-three.md) | 为什么中间系数会是零？ | nonbonding orbital |
 | [2.4 耦合与时间](chapter-02/04-time.md) | 耦合不变，电子的占据概率一定会振荡吗？ | time evolution, relative phase |
