@@ -99,7 +99,7 @@ J=2\int_0^\infty r^2 e^{-2r}
 当球壳半径小于核间距时，绝对值里的差是负数，要把它反过来：
 
 ```math
-0<r<q:\qquad \frac{r+q-(q-r)}{rq}=\frac{2r}{rq}=\frac{2}{q}.
+q > r > 0:\qquad \frac{r+q-(q-r)}{rq}=\frac{2r}{rq}=\frac{2}{q}.
 ```
 
 当球壳半径等于或大于核间距时，差已经是非负数：
