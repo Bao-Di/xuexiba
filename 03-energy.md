@@ -17,9 +17,9 @@
 
 量子力学把这个加权平均写成：
 
-$$
+```math
 \langle T\rangle=\int\psi^*(x)\,[\hat T\psi(x)]\,dx.
-$$
+```
 
 这里用一维归一化波函数 $`\psi`$ ， $`x`$ 是位置， $`dx`$ 是小段长度，星号表示复共轭。 $`\hat T`$ 是动能算符，即对右边波函数做的数学操作。尖括号表示对相同制备条件重复测量的平均，单位为能量。
 
@@ -74,10 +74,10 @@ $`\displaystyle \int_{-\infty}^{+\infty}\psi^*\psi''\,dx =[\psi^*\psi']_{-\infty
 
 所以，对上面的一维束缚态：
 
-$$
+```math
 \boxed{\langle T\rangle=\frac{\hbar^2}{2m}
 \int_{-\infty}^{+\infty}\left|\frac{d\psi}{dx}\right|^2 dx}
-$$
+```
 
 $`d\psi/dx`$ 描述波函数随位置的变化。积分要考虑**整个空间**；三维时还要把另外两个方向的导数模平方加进来，并对体积积分。不能把节面上的一点解释成“电子在那里跑得特别快”。
 

@@ -8,10 +8,10 @@
 
 固定两个质子，相距 $`R`$ ，暂时不算核的运动。一个电子的薛定谔方程是：
 
-$$
+```math
 \underbrace{\left(\hat T-\frac{K}{r_A}-\frac{K}{r_B}\right)}_{\hat H_e}\Psi
 =E_e\Psi,\qquad K=\frac{e^2}{4\pi\varepsilon_0}.
-$$
+```
 
 $`\hat T`$ 是电子动能算符， $`r_A,r_B`$ 是电子位置到两核的距离。 $`e`$ 是元电荷的大小， $`\varepsilon_0`$ 是真空介电常数。两个负号表示吸引。 $`\hat H_e`$ 是电子哈密顿算符， $`\Psi`$ 是待求的空间波函数， $`E_e`$ 是对应的电子能量。若距离用 Å， $`K`$ 约为 14.4 eV·Å。
 
@@ -23,9 +23,9 @@ $`\hat T`$ 是电子动能算符， $`r_A,r_B`$ 是电子位置到两核的距�
 
 现在只选这两个已知的氢原子 1s 轨道，尝试组合出分子轨道：
 
-$$
+```math
 \Psi \approx c_A\phi_A+c_B\phi_B.
-$$
+```
 
 $`\phi_A,\phi_B`$ 分别以 A、B 为中心，叫作基函数； $`c_A,c_B`$ 是待求的无量纲系数。这就是原子轨道线性组合（linear combination of atomic orbitals，LCAO）。
 
@@ -50,23 +50,23 @@ $`\phi_A,\phi_B`$ 分别以 A、B 为中心，叫作基函数； $`c_A,c_B`$ 是
 
 先保留 $`c_A,c_B`$ ，不要求它们相等。这里两个 1s 轨道都已分别归一化，波函数和系数都取实数。把组合波函数平方，要求在整个空间找到这个电子的总概率为 1：
 
-$$
+```math
 \begin{aligned}
 1 &= \int (c_A\phi_A+c_B\phi_B)^2\,dV \\
   &= c_A^2\underbrace{\int\phi_A^2\,dV}_{1}
    + c_B^2\underbrace{\int\phi_B^2\,dV}_{1}
    + 2c_Ac_B\underbrace{\int\phi_A\phi_B\,dV}_{S}.
 \end{aligned}
-$$
+```
 
 $`dV=dx\,dy\,dz`$ 是一小块空间体积。每个积分都遍及整个三维空间。前两项的积分各为 1。第三项来自完全平方公式中的交叉项；系数不随位置改变，所以能提到积分号外。
 
 **我们把剩下的轨道乘积积分叫作重叠积分（overlap integral）。** 一般定义和本例的归一化条件分别是：
 
-$$
+```math
 S\equiv\int\phi_A^*(\mathbf r)\phi_B(\mathbf r)\,dV,\qquad
 1=c_A^2+c_B^2+2c_Ac_BS.
-$$
+```
 
 $`\mathbf r`$ 是空间中的同一个位置。星号表示复共轭，这里的实 1s 轨道取共轭后不变。右式采用上面说的实数条件。**S 只描述所选的两个轨道， $`2c_Ac_BS`$ 才是它们在这个组合里的交叉贡献。** S 没有单位，不是电子落在两核之间的概率。
 
@@ -94,23 +94,23 @@ $`R`$ 是两个核之间的固定距离。积分时，取样点在空间各处�
 
 沿用[第一节的氢原子基态](01-wave.md)，把同样的 1s 轨道分别放在两个核上：
 
-$$
+```math
 \phi_A(\mathbf r)=\frac{e^{-r_A/a_0}}{\sqrt{\pi a_0^3}},
 \qquad
 \phi_B(\mathbf r)=\frac{e^{-r_B/a_0}}{\sqrt{\pi a_0^3}}.
-$$
+```
 
 $`a_0\approx0.529`$ Å是玻尔半径；这里指数函数的底 $`e`$ 是自然常数。把两个分母相乘、指数相加，得到：
 
-$$
+```math
 S(R)=\frac{1}{\pi a_0^3}\iiint_{\mathbb R^3}e^{-(r_A+r_B)/a_0}\,dx\,dy\,dz .
-$$
+```
 
 三重积分表示在每个位置先乘两个波函数，再把所有小体积的贡献加起来。积分的体积单位与前面的 $`1/a_0^3`$ 相消。对这两个固定形状的氢 1s 轨道，积分的[解析结果](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_%28Physical_and_Theoretical_Chemistry%29/Quantum_Mechanics/11%3A_Molecules/Overlap_Integral)是：
 
-$$
+```math
 \boxed{S(R)=e^{-q}\left(1+q+\frac{q^2}{3}\right)},\qquad q=\frac{R}{a_0}.
-$$
+```
 
 $`q`$ 表示核间距是玻尔半径的多少倍。这个简式不能直接套到不同形状的轨道上，例如 Bi 6s 和 O 2p。
 
@@ -148,10 +148,10 @@ $`\displaystyle S=\frac{3(q^2+2q+2)-q^2}{6}e^{-q}=\left(1+q+\frac{q^2}{3}\right)
 
 因此两种归一化的分子轨道为：
 
-$$
+```math
 \Psi_\pm=N_\pm(\phi_A\pm\phi_B),\qquad
 N_\pm=\frac{1}{\sqrt{2(1\pm S)}}.
-$$
+```
 
 成键态两处都取加号，反键态两处都取减号。两个系数没有消失，只是把它们共有的大小提到了括号外。两个核很远时， $`S\to0`$ ，这时两个归一化系数才都趋近 $`1/\sqrt2`$ 。
 
