@@ -92,12 +92,23 @@ J=2\int_0^\infty r^2 e^{-2r}
 \begin{aligned}
 \int_{-1}^1\frac{du}{r_A}
 &=\left[-\frac{\sqrt{r^2+q^2-2rqu}}{rq}\right]_{-1}^{1}\\
-&=\frac{r+q-|r-q|}{rq}
-=\begin{cases}2/q,&r<q,\\2/r,&r\ge q.\end{cases}
+&=\frac{r+q-|r-q|}{rq}.
 \end{aligned}
 ```
 
-绝对值在 r = q 处换号，所以外层积分也在这里分开：
+当球壳半径小于核间距时，绝对值里的差是负数，要把它反过来：
+
+```math
+0<r<q:\qquad \frac{r+q-(q-r)}{rq}=\frac{2r}{rq}=\frac{2}{q}.
+```
+
+当球壳半径等于或大于核间距时，差已经是非负数：
+
+```math
+r\ge q:\qquad \frac{r+q-(r-q)}{rq}=\frac{2q}{rq}=\frac{2}{r}.
+```
+
+两式在 r = q 处给出相同的值。r = 0 处取第一式的极限。把这两段结果代回去，外层积分也在 r = q 处分开：
 
 ```math
 J=\frac4q\int_0^q r^2 e^{-2r}dr
