@@ -1,0 +1,161 @@
+\documentclass[UTF8,fontset=fandol,11pt,a4paper]{ctexart}
+\usepackage[left=19mm,right=19mm,top=16mm,bottom=17mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fancyhdr}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={从晶格畸变到布洛赫波：两页复习笔记}}
+\definecolor{ink}{HTML}{162E3B}
+\definecolor{teal}{HTML}{006D69}
+\definecolor{gold}{HTML}{A34714}
+\definecolor{grayblue}{HTML}{425D6B}
+\definecolor{rulec}{HTML}{B7CED1}
+\definecolor{wash}{HTML}{EAF5F3}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\setlength{\footskip}{8mm}
+\fancyfoot[L]{\small\color{grayblue}凝聚态物理\quad / \quad 从晶格畸变到布洛赫波}
+\fancyfoot[R]{\sffamily\bfseries\color{teal}\thepage\quad / \quad 2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\linespread{1.1}
+\newcommand{\topic}[3]{%
+  {\sffamily\bfseries\small\color{teal}#1 \quad / \quad #2}\par
+  \vspace{2mm}{\sffamily\bfseries\fontsize{21}{27}\selectfont #3\par}
+  \vspace{1mm}{\color{rulec}\hrule height .8pt}\vspace{2mm}}
+\newcommand{\sect}[2]{\par\vspace{3mm}{\sffamily\bfseries\large\textcolor{teal}{#1}\quad #2\par}\nopagebreak}
+\newcommand{\key}[1]{{\bfseries\color{teal}#1}}
+\newcommand{\aside}[1]{\par{\small\color{grayblue}#1\par}}
+\newcommand{\recap}[1]{\par\vspace{2mm}\begingroup\setlength{\fboxsep}{9pt}%
+ \colorbox{wash}{\parbox{\dimexpr\linewidth-18pt\relax}{#1}}\par\endgroup}
+\begin{document}
+\color{ink}
+\topic{01}{LATTICE DISTORTION}{畸变能降低电子能量，原子为什么不一直移动？}
+决定平衡位置的是\key{总能量}。原子再移动一点，电子能量可能还在降，但晶格的弹性能也在升。要比较的是这两项在\emph{同一小段位移}内各改变了多少。
+
+\sect{1}{中间原子移动，两边的耦合怎么变？}
+设三个原子排成直线，固定 A、C，让 B 向左移动 \(u>0\)。每个原子只保留一个轨道，轨道的在位能都为 \(\varepsilon\)。只考虑一个电子，忽略 A 和 C 之间的直接耦合。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+\foreach \x/\txt in {0/未畸变,8.55/向左移动后}{
+  \node[anchor=west,font=\sffamily\small,text=grayblue] at (\x,1.15) {\txt};
+}
+\draw[very thick,grayblue] (0,0)--(7,0);
+\draw[very thick,teal,line width=1.8pt] (8.55,0)--(11.22,0);
+\draw[thick,grayblue] (11.22,0)--(15.55,0);
+\draw[grayblue,densely dashed] (12.05,-.25)--(12.05,.94);
+\draw[gold,->,thick] (12.05,.68)--(11.22,.68) node[midway,above] {\(u\)};
+\foreach \x/\txt in {0/A,7/C,8.55/A,15.55/C}
+  \node[circle,fill=ink,text=white,minimum size=7mm,font=\sffamily\bfseries] at (\x,0){\txt};
+\foreach \x in {3.5,11.22}
+  \node[circle,fill=teal,text=white,minimum size=7mm,font=\sffamily\bfseries] at (\x,0){B};
+\foreach \x/\txt in {1.75/t,5.25/t,9.87/{t_1=t+gu},13.38/{t_2=t-gu}}
+  \node at (\x,-.48){\(\txt\)};
+\end{tikzpicture}
+\end{center}
+\aside{\(t>0\) 是原来的跳跃积分大小（能量）；\(g>0\) 表示位移每增加一个单位，耦合改变多少（能量/长度）。图中标的是耦合大小，哈密顿矩阵的相邻非对角元为 \(-t_1,-t_2\)。这是小位移近似。}
+
+\sect{2}{电子省下多少能量？晶格付出多少能量？}
+把 \(t_1,t_2\) 代入前面求出的三原子最低能级。因为只有一个电子，它在基态就占据这个能级：
+\[
+ E_{\rm el}(u)=\varepsilon-\sqrt{t_1^2+t_2^2}
+ =\varepsilon-\sqrt{(t+gu)^2+(t-gu)^2}
+ =\varepsilon-\sqrt{2t^2+2g^2u^2}.
+\]
+两个平方展开后，\(+2tgu\) 与 \(-2tgu\) 抵消。只要 \(u\ne0\)，根号就比原来大，前面又有负号，所以电子能量降低。晶格的弹性代价则随位移的平方增加：
+\[
+ E_{\rm lat}(u)=\tfrac12 Ku^2,\qquad
+ \boxed{E_{\rm tot}(u)=E_{\rm el}(u)+E_{\rm lat}(u)} .
+\]
+\aside{\(K>0\) 是该畸变的弹性常数（能量/长度平方）。下标 \(\rm el,lat,tot\) 分别指电子、晶格和总能量。}
+
+\sect{3}{平衡位置看斜率，不是看两项能量是否相等}
+\begin{minipage}[c]{.49\linewidth}
+\centering
+\begin{tikzpicture}[x=3.95cm,y=1cm,>=Stealth]
+\draw[->,grayblue] (-.97,0)--(.98,0) node[below] {\(u\)};
+\draw[->,grayblue] (0,-1.55)--(0,2.14) node[right] {\(\Delta E_{\rm tot}\)};
+\draw[teal,line width=1.5pt,domain=-.9:.9,samples=131,smooth]
+ plot (\x,{96*(sqrt(2)-sqrt(2+2*\x*\x)+.625*\x*\x)});
+\foreach \x/\lab in {-.52915/{-u_*},.52915/{+u_*}}{
+  \draw[dashed,grayblue] (\x,0)--(\x,-1.035);
+  \fill[gold] (\x,-1.035)circle(2.4pt);
+  \node[below,gold] at (\x,-1.07){\(\lab\)};
+}
+\node[above left] at (0,0){\(0\)};
+\end{tikzpicture}
+\aside{示意：畸变有利时，左右各有一个最低点。\\
+\(\Delta E_{\rm tot}=E_{\rm tot}(u)-E_{\rm tot}(0)\)。}
+\end{minipage}\hfill
+\begin{minipage}[c]{.48\linewidth}
+沿右边看，从 \(0\) 到 \(u_*\)，电子节省的能量多于弹性代价。越过 \(u_*\) 后，再移动同样一小段，弹性代价反而更大。
+\[
+ \left.\frac{dE_{\rm tot}}{du}\right|_{u_*}=0,\quad
+ \left.\frac{d^2E_{\rm tot}}{du^2}\right|_{u_*}>0 .
+\]
+\aside{第一项表示斜率为零，即合力为零；第二项表示曲线在这里向上弯，小幅偏离会受到回复力。}
+\end{minipage}
+\par\vspace{3mm}
+图中的 \(u=0\) 也满足斜率为零，为什么它却不是稳定位置？对总能量求导，检查原点的弯曲方向：
+\[
+ \frac{dE_{\rm tot}}{du}=u\left(K-\frac{2g^2}{\sqrt{2t^2+2g^2u^2}}\right)
+ \quad\Longrightarrow\quad
+ \left.\frac{d^2E_{\rm tot}}{du^2}\right|_0=K-\frac{\sqrt 2\,g^2}{t}.
+\]
+\aside{在这个模型里，若 \(\sqrt 2\,g^2/t>K\)，原点处曲线向下弯，稍微偏离就能降低总能量；否则最低点在原点。}
+\vfill
+\recap{\key{平衡位置不等于原子静止。} 过了最低点，继续向外移会使总能量升高，合力指向平衡位置。原子若带着速度经过最低点，仍会越过它，在附近振动。}
+\newpage
+
+\topic{02}{TIGHT BINDING \& BLOCH WAVES}{每个格点的概率都一样，能量为什么不同？}
+上一页改变了原子的位置，因此改变了耦合。现在换一个问题：\key{固定原子的位置，保持每条键的耦合都相同，只改变电子波函数的相对相位，能量还会变吗？}
+
+\sect{1}{从三个原子到一条长链}
+用紧束缚模型（tight binding）。每个格点取一个局域轨道 \(\phi_n\)，它们相互正交且各自归一。\(N\) 个轨道给出 \(N\) 个独立的空间本征态，\key{不一定有 \(N\) 个不同的能量}。例如 \(t=0\) 时，所有轨道的能量都等于 \(\varepsilon\)。打开相邻轨道之间的耦合后，能级开始分裂。先忽略自旋和电子间相互作用。
+\[
+ \Psi(x)=\sum_n c_n\phi_n(x),\qquad
+ \underbrace{\varepsilon c_n}_{\text{本格点}}
+ \underbrace{-t c_{n-1}-t c_{n+1}}_{\text{左右邻居}}=E c_n .
+\]
+\aside{\(x\) 是位置，\(n\) 是格点编号。\(c_n\) 是轨道的概率幅，\(|c_n|^2\) 是测得电子处于该轨道的概率。右式是薛定谔方程的第 \(n\) 行，\(E\) 是整个态的能量；每个邻居都通过 \(-t\) 贡献一项。}
+
+\sect{2}{先看两排符号：概率相同，相邻项却不同}
+为避免端点，取一条首尾相接的均匀长链，\(N\) 为偶数。下表只写出连续四个格点，省略了每个系数共同的因子 \(1/\sqrt N\)。两排在每个格点的概率都是 \(1/N\)。
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+相邻关系 & 四个系数的符号 & \(c_{n-1}+c_{n+1}\) & 代回得到的能量 \(E\)\\
+\midrule
+\textcolor{teal}{同相} & \(+1\quad +1\quad +1\quad +1\) & \(+2c_n\) & \(\varepsilon-2t\)\\
+\textcolor{gold}{反相} & \(+1\quad -1\quad +1\quad -1\) & \(-2c_n\) & \(\varepsilon+2t\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+例如反相时，两个邻居的系数都是 \(-c_n\)。乘上矩阵里的 \(-t\)，就得到 \(+2tc_n\)。所以能量升高。\key{取模平方会丢掉相位信息，哈密顿矩阵的邻居项却保留了它。}
+
+\sect{3}{允许相位逐格变化，就得到整条能带}
+均匀链有平移对称性，可以选取这样的本征态：每往右走一个晶格间距 \(a\)，系数就乘上同一个相位因子 \(e^{ika}\)。这就是这里的布洛赫波（Bloch wave）。
+\[
+ c_n=\frac{e^{ikna}}{\sqrt N},\qquad c_{n+1}=c_ne^{ika},\qquad c_{n-1}=c_ne^{-ika}.
+\]
+\aside{\(k\) 是波矢，单位为长度的倒数；\(ka\) 是相邻格点的相位差，\(i^2=-1\)。因 \(|e^{ikna}|=1\)，每个格点的概率仍是 \(1/N\)。}
+把左右两项相加，再代回第 \(n\) 行。利用欧拉公式，两项的虚部正好抵消：
+\[
+ c_{n-1}+c_{n+1}=c_n(e^{-ika}+e^{ika})=2c_n\cos(ka).
+\]
+\[
+ [\varepsilon-2t\cos(ka)]c_n=Ec_n
+ \quad\overset{\div\,c_n}{\Longrightarrow}\quad \boxed{E(k)=\varepsilon-2t\cos(ka)} .
+\]
+相位差 \(ka=0\) 对应同相，\(ka=\pi\) 对应反相。当 \(N\) 很大时，允许的相位差排列得很密，能级也密集到近似连续，形成能带。因为余弦在 \(-1\) 和 \(+1\) 之间，能带宽度为
+\[
+ W=E_{\max}-E_{\min}=(\varepsilon+2t)-(\varepsilon-2t)=\boxed{4t}.
+\]
+\vfill
+\recap{\key{局域轨道不等于局域电子。} 用局域轨道也能拼出遍布全链的态。\(t\) 是耦合能量，不是跳跃所需的时间，也不代表热激活跳跃导电。判断金属或绝缘体，下一步要看电子怎样填充能带。}
+\end{document}

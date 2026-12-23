@@ -8,6 +8,8 @@
 
 **复习：** [第一章十道口试题](review.md) · [第二章推导索引与八道口试题](chapter-02/review.md)
 
+**两页笔记：** [从晶格畸变到布洛赫波（PDF）](chapter-02/distortion-to-bloch.pdf) · [LaTeX 源文件](chapter-02/distortion-to-bloch.tex)
+
 ## 从哪里开始
 
 ### 第一章：从电子云到跳跃导电
