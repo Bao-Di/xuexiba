@@ -185,4 +185,4 @@ W 是带宽。若允许 t 取负号，最高和最低交换，带宽写成 $`4|t
 
 **核对出处：** [Mochizuki §41.1.2](https://mochizuki-tus.github.io/QM_Textbook_EN/ch41_band_1d_chain.html) 的有限开链，[Feynman 第三卷 13–2](https://www.feynmanlectures.caltech.edu/III_13.html) 的晶格能量本征态，以及 [TU Delft 的 Tight-binding model，Solving the equations of motion → Electrons](https://solidstate.quantumtinkerer.tudelft.nl/7_tight_binding) 可交叉核对长链色散。数值表按本章参数计算。
 
-[下一页：第二章复习与推导索引](review.md)
+[下一讲：不同 k 的 Bloch 态为什么能相加？](05a-bloch.md) · [第二章复习与推导索引](review.md)

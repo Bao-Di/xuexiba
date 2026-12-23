@@ -40,9 +40,11 @@
 | [2.3 三个位置](chapter-02/03-three.md) | 为什么中间系数会是零？ | nonbonding orbital |
 | [2.4 耦合与时间](chapter-02/04-time.md) | 耦合不变，电子的占据概率一定会振荡吗？ | time evolution, relative phase |
 | [2.5 从 N 到能带](chapter-02/05-chain.md) | 为什么能级越来越密，带宽却有限？ | tight binding, dispersion, bandwidth |
+| [2.5A 不同 k 的态为什么能相加](chapter-02/05a-bloch.md) | 每个 Bloch 态都均匀分布，怎样相加才能只留下 A？ | Bloch state, superposition, interference |
 
 ## 按问题复习
 
+- **波矢与叠加：** [四个数和正负号从哪来](chapter-02/05a-bloch.md) · [相干叠加与随机抽取的区别](chapter-02/05a-bloch.md#两个-k-各占一半为什么不等于随机抽一个) · [用四个态还原 A 轨道](chapter-02/05a-bloch.md#五怎样只留下-a)
 - **跳跃积分：** [t 是从 A 到 B 所需的时间吗？](chapter-02/review.md#t-是从-a-到-b-所需的时间吗) · [为什么这不是从成键态跳到反键态](chapter-02/review.md#从-a-到-b-是从成键态跳到反键态吗)
 - **成键：** [为什么有加号和减号](02-bond.md#加号和减号是怎样出现的) → [重叠积分 S](02-bond.md#重叠积分-s) → [怎样比较能量](02-bond.md#到底能不能结合怎么看)
 - **宽度和动能：** [动能积分从哪来](03-energy.md#为什么动能和波函数的变化有关) → [怎么量 L](04-localization.md#特征宽度-l-怎么量) → [一步步推导 1/L²](04a-width-energy.md) → [光谱能测到什么](04-localization.md#宽度和实际物性)
