@@ -175,6 +175,8 @@ $`i,j`$ 取 A 或 B。 $`H_{ij}`$ 是能量矩阵元，单位 eV； $`\hat H_e`$
 
 </details>
 
+**学过 S，想知道它在矩阵里有什么用？** [用左右两格手算：为什么重叠矩阵会变成单位矩阵？](chapter-02/01b-overlap.md) 第二章把这里的原始轨道改记为 $`\chi_A,\chi_B`$，用 $`\phi_A,\phi_B`$ 表示正交归一后的新轨道。
+
 ## 到底能不能结合，怎么看？
 
 把相距无穷远的氢原子加一个质子的能量定为零。下面是按 [Ackland §7.3 的双 1s 轨道公式](https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Quantum_Physics_%28Ackland%29/07%3A_Hydrogen_ion_and_Covalent_Bonding/7.03%3A_The_Electronic_Ground_State)计算的模型值，**不是实验键长或实验能量**。
